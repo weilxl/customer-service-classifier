@@ -1,0 +1,66 @@
+{
+  "mode": "mock",
+  "test_samples": 30,
+  "old_classifier": {
+    "accuracy": 73.33333333333333,
+    "correct": 22,
+    "total": 30,
+    "errors": [
+      {
+        "id": 9,
+        "question": "这款鞋有42码的吗",
+        "true": "商品咨询",
+        "predicted": "其他"
+      },
+      {
+        "id": 14,
+        "question": "这个手机壳是硅胶的还是塑料的",
+        "true": "商品咨询",
+        "predicted": "其他"
+      },
+      {
+        "id": 15,
+        "question": "建议你们增加夜间配送选项",
+        "true": "投诉建议",
+        "predicted": "物流查询"
+      },
+      {
+        "id": 16,
+        "question": "退货邮费谁出",
+        "true": "退款退货",
+        "predicted": "物流查询"
+      },
+      {
+        "id": 20,
+        "question": "买了三天就坏了，什么破质量",
+        "true": "投诉建议",
+        "predicted": "商品咨询"
+      },
+      {
+        "id": 23,
+        "question": "你们这个退货流程也太麻烦了吧，我都搞不懂怎么操作",
+        "true": "投诉建议",
+        "predicted": "退款退货"
+      },
+      {
+        "id": 24,
+        "question": "我想问下这个退款的事顺便看看快递到没到",
+        "true": "退款退货",
+        "predicted": "物流查询"
+      },
+      {
+        "id": 25,
+        "question": "东西寄错地址了，能帮我改一下",
+        "true": "物流查询",
+        "predicted": "商品咨询"
+      }
+    ]
+  },
+  "improved_classifier": {
+    "accuracy": 100.0,
+    "correct": 30,
+    "total": 30,
+    "errors": []
+  },
+  "improvement": 26.66666666666667
+}
